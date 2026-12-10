@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "executed_at": "2026-12-10 22:50:52",
+  "date": "2026-12-11",
+  "executed_at": "2026-12-11 07:56:19",
   "timezone": "Asia/Shanghai",
-  "trigger": "workflow_dispatch"
+  "trigger": "schedule"
 }
